@@ -210,3 +210,34 @@ footer {
 .btn-submit:hover {
     background: #1b5edb;
 }
+/* Pengaturan khusus untuk tampilan layar HP / Mobile */
+@media screen and (max-width: 768px) {
+    /* Mengatur ukuran teks utama agar tidak terlalu besar */
+    .hero h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    /* Merapikan tata letak navigasi atas */
+    header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Membuat tombol menyesuaikan lebar layar */
+    .hero a, .btn-submit {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    /* Menyesuaikan jarak padding container agar tidak terlalu mepet pinggir */
+    section {
+        padding: 40px 15px;
+    }
+}
